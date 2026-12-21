@@ -1,0 +1,13 @@
+{
+    "response": [
+        {
+            "datetime": 1797847721,
+            "filename": "lineage-24.2-20261221-GAPPS-waydroid_arm64_only-system.zip",
+            "id": "d18e740b752969ec3bb6db23f3ac6c857c4f372941308ffb7ae0b1169a435198",
+            "romtype": "GAPPS",
+            "size": 1311482581,
+            "url": "https://github.com/webOS-ports/waydroid-images/releases/download/lineage-24.2-20261221-gapps/lineage-24.2-20261221-GAPPS-waydroid_arm64_only-system.zip",
+            "version": "24.2"
+        }
+    ]
+}
