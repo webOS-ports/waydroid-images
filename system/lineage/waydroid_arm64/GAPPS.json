@@ -1,12 +1,12 @@
 {
     "response": [
         {
-            "datetime": 1797851174,
-            "filename": "lineage-24.2-20261221-GAPPS-waydroid_arm64-system.zip",
-            "id": "e1695a5bf94db36937e53c5cc568d9285a65c4258e7d0760bba17d4b6997b47a",
+            "datetime": 1797882357,
+            "filename": "lineage-24.2-20261221-r2-GAPPS-waydroid_arm64-system.zip",
+            "id": "0878ba6a205b48e15d2bdb4ae02d1d3ee741b266ea3b0a72ff99f90f61603775",
             "romtype": "GAPPS",
-            "size": 1415973973,
-            "url": "https://github.com/webOS-ports/waydroid-images/releases/download/lineage-24.2-20261221-gapps/lineage-24.2-20261221-GAPPS-waydroid_arm64-system.zip",
+            "size": 1415956518,
+            "url": "https://github.com/webOS-ports/waydroid-images/releases/download/lineage-24.2-20261221-gapps-r2/lineage-24.2-20261221-r2-GAPPS-waydroid_arm64-system.zip",
             "version": "24.2"
         }
     ]
