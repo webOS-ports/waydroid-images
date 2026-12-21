@@ -1,0 +1,13 @@
+{
+    "response": [
+        {
+            "datetime": 1797834818,
+            "filename": "lineage-24.2-20261221-VANILLA-waydroid_arm64_only-system.zip",
+            "id": "8f1bdec311fa53a343b8bb60e185d170fbdc50aaf90487b4e14473c67cd40519",
+            "romtype": "VANILLA",
+            "size": 905780053,
+            "url": "https://github.com/webOS-ports/waydroid-images/releases/download/lineage-24.2-20261221/lineage-24.2-20261221-VANILLA-waydroid_arm64_only-system.zip",
+            "version": "24.2"
+        }
+    ]
+}
