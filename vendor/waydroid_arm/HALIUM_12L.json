@@ -1,0 +1,13 @@
+{
+    "response": [
+        {
+            "datetime": 1797845045,
+            "filename": "lineage-24.2-20261221-waydroid_arm-vendor.zip",
+            "id": "00e72312a670c8e381dd3a5e33a19917be4f28a7bf1726dc1af7589a333fe763",
+            "romtype": "HALIUM_12L",
+            "size": 81256477,
+            "url": "https://github.com/webOS-ports/waydroid-images/releases/download/lineage-24.2-20261221/lineage-24.2-20261221-waydroid_arm-vendor.zip",
+            "version": "24.2"
+        }
+    ]
+}
