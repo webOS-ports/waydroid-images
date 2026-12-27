@@ -1,12 +1,12 @@
 {
     "response": [
         {
-            "datetime": 1798276979,
-            "filename": "lineage-24.2-20261226-waydroid_arm-vendor.zip",
-            "id": "d44db2f1f2c0b5ca3c7707f2b2701282820f13c2b881401df4abb50ca14c1ce9",
+            "datetime": 1798356868,
+            "filename": "lineage-24.2-20261227-waydroid_arm-vendor.zip",
+            "id": "d0ec767698411227a6e25d01a6a31894f1abe275b3686e04533fdbb390919c8e",
             "romtype": "HALIUM_14",
-            "size": 86234340,
-            "url": "https://github.com/webOS-ports/waydroid-images/releases/download/lineage-24.2-20261226/lineage-24.2-20261226-waydroid_arm-vendor.zip",
+            "size": 86234417,
+            "url": "https://github.com/webOS-ports/waydroid-images/releases/download/lineage-24.2-20261227/lineage-24.2-20261227-waydroid_arm-vendor.zip",
             "version": "24.2"
         }
     ]
